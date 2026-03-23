@@ -44,12 +44,9 @@ function getRoom(roomName) {
   return rooms[roomName];
 }
 
-app.use(express.static(path.join(__dirname, '..')));
-
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, '..', 'index.html'));
+  res.send("Server running 🚀");
 });
-
 function randomNum() {
   return Math.floor(Math.random() * (MAX_NUM - MIN_NUM + 1)) + MIN_NUM;
 }
